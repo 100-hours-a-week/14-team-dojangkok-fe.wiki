@@ -23,7 +23,7 @@
 
    [노션에서 보기](https://www.notion.so/2e1c2d61e3c780759bc4e04d4b57aa28?source=copy_link)
 
-   [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EB%AC%B8%EC%84%9Curl)
+   [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95-%EB%AC%B8%EC%84%9C)
 
 2. 유저 플로우 차트 문서
 3. 도메인 별 테크 스펙 문서
