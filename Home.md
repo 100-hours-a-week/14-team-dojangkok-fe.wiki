@@ -45,7 +45,7 @@
 
       [노션에서 보기](https://www.notion.so/FE-2e9c2d61e3c780c68c7fd2e3a1cbaf2a?source=copy_link)
  
-      [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B3%B5%ED%86%B5-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
+      [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EC%9D%B8%EC%A6%9D-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
 
    - 쉬운 계약서 도메인 테크 스펙
 
