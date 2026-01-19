@@ -53,6 +53,12 @@
  
       [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EC%89%AC%EC%9A%B4-%EA%B3%84%EC%95%BD%EC%84%9C-%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
 
+4. 프론트엔드 개발 표준 및 구조 설계
+
+   [노션에서 보기](https://www.notion.so/2ecc2d61e3c780368f95dbb2ef508efc?source=copy_link)
+
+   [깃허브 위키에서 보기]()
+
 ## 개발 일정
 | 기간 | 주요 작업 |
 |------|-------------|
