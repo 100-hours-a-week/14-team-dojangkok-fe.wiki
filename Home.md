@@ -34,6 +34,25 @@
    [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%ED%94%8C%EB%A1%9C%EC%9A%B0%EC%B0%A8%ED%8A%B8)
 
 3. 도메인 별 테크 스펙 문서
+   
+   - 공통 테크 스펙
+
+      [노션에서 보기](https://www.notion.so/FE-2e8c2d61e3c78052b7dbfd3a0ddb9bf9?source=copy_link)
+ 
+      [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B3%B5%ED%86%B5-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
+
+   - 인증 도메인 테크 스펙
+
+      [노션에서 보기](https://www.notion.so/FE-2e9c2d61e3c780c68c7fd2e3a1cbaf2a?source=copy_link)
+ 
+      [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B3%B5%ED%86%B5-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
+
+   - 쉬운 계약서 도메인 테크 스펙
+
+      [노션에서 보기](https://www.notion.so/FE-2e9c2d61e3c780fca2f9eeb2932c20cd?source=copy_link)
+ 
+      [깃허브 위키에서 보기](https://github.com/100-hours-a-week/14-team-DojangKok-fe/wiki/%EA%B3%B5%ED%86%B5-%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C)
+
 
 ## 개발 일정
 | 기간 | 주요 작업 |
